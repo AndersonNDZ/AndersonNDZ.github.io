@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anderson (@AndersonNDZ) — Solo Indie Builder · Tactics RPG &amp; Alumia</title>
+  <meta name="description" content="Solo indie builder from Brazil shipping a Unity 6 3D Tactical RPG (Tactics) and a full-stack pregnancy-to-age-2 mobile app (Alumia) using multi-agent coding and generative 3D pipelines.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anderson (@AndersonNDZ) — Solo Builder Showcase">
+  <meta property="og:description" content="Tactics (Unity 6 3D Tactical RPG · 549 automated tests) & Alumia (Expo + Next.js + Supabase · 159 test suites). Built solo with AI-assisted engineering & 3D pipelines.">
+  <meta property="og:image" content="assets/og-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@AndersonNdz">
+  <meta name="twitter:title" content="Anderson (@AndersonNDZ) — Tactics & Alumia Showcase">
+  <meta name="twitter:description" content="Solo indie builder shipping a Unity 6 3D Tactical RPG and a full-stack React Native + Supabase app with multi-agent & generative 3D pipelines.">
+  <meta name="twitter:image" content="assets/og-preview.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--gold" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--lilac" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__text">
+          <strong>Anderson</strong>
+          <small>@AndersonNDZ</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#tactics" class="nav__link" data-nav="tactics">Tactics</a>
+        <a href="#alumia" class="nav__link" data-nav="alumia">Alumia</a>
+        <a href="#pipelines" class="nav__link" data-nav="pipelines">AI Pipelines</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="social-pill" href="https://github.com/AndersonNDZ" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.07.79 2.16v3.2c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="social-pill social-pill--x" href="https://x.com/AndersonNdz" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>@AndersonNdz</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__intro">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Solo Indie Builder · Brazil · Coding Agents &amp; Generative 3D Pipelines</span>
+          </div>
+
+          <h1 class="hero__title">
+            Shipping a <span class="text-gold">3D Tactical RPG</span> and a <span class="text-lilac">Full-Stack Mobile App</span> — solo.
+          </h1>
+
+          <p class="hero__lead">
+            I design, architect, and build end-to-end products independently by pairing strict engineering discipline with multi-agent coding loops, Blender &amp; Unity CLI automation, and custom generative 3D/2D visual pipelines.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#tactics" class="btn btn--gold">Explore Tactics RPG</a>
+            <a href="#alumia" class="btn btn--lilac">Explore Alumia App</a>
+            <a href="#pipelines" class="btn btn--ghost">AI &amp; Engineering Stack</a>
+          </div>
+        </div>
+
+        <!-- Verified Engineering Telemetry -->
+        <div class="telemetry" aria-label="Verified engineering metrics across both repositories">
+          <div class="telemetry__item">
+            <span class="telemetry__num">549</span>
+            <span class="telemetry__label">Automated Unity Tests</span>
+            <span class="telemetry__sub">525 EditMode · 24 PlayMode</span>
+          </div>
+          <div class="telemetry__item">
+            <span class="telemetry__num">159</span>
+            <span class="telemetry__label">Full-Stack Test Suites</span>
+            <span class="telemetry__sub">123 App/Core · 36 pgTAP RLS</span>
+          </div>
+          <div class="telemetry__item">
+            <span class="telemetry__num">185</span>
+            <span class="telemetry__label">Decoupled C# Scripts</span>
+            <span class="telemetry__sub">8 Unity Assembly Definitions</span>
+          </div>
+          <div class="telemetry__item">
+            <span class="telemetry__num">55</span>
+            <span class="telemetry__label">PostgreSQL Migrations</span>
+            <span class="telemetry__sub">Row-Level Security · 6 Edge Fns</span>
+          </div>
+        </div>
+
+        <!-- Dual Visual Preview Cards Above the Fold -->
+        <div class="hero-cards">
+          <a href="#tactics" class="hero-card hero-card--tactics">
+            <div class="hero-card__media">
+              <img src="assets/tactics/riverside-diorama.webp" alt="Tactics — Riverside Village floating isometric diorama in Unity URP with chibi soldiers on rooftops and stone bridges over blue canals" width="1920" height="1080">
+              <span class="hero-card__badge badge--gold">01 · Unity 6000.6 · C# · Private Repo</span>
+            </div>
+            <div class="hero-card__body">
+              <div class="hero-card__top">
+                <h2>Tactics <span class="muted-sub">Chronicles of Aldmere</span></h2>
+                <span class="arrow-chip" aria-hidden="true">↓</span>
+              </div>
+              <p>Grid-based 3D tactical RPG inspired by <em>Final Fantasy Tactics</em>. Floating isometric Blender dioramas, War Chronicle 2× baked UI Toolkit, and an iterative 8-view AI 3D asset pipeline.</p>
+            </div>
+          </a>
+
+          <a href="#alumia" class="hero-card hero-card--alumia">
+            <div class="hero-card__media hero-card__media--alumia">
+              <div class="alumia-hero-collage">
+                <img class="collage-scene" src="assets/alumia/mascot-mobile-scene.jpg" alt="Alumia 3D clay-and-felt sheep mascot sitting on a lilac cushion beneath a wooden nursery mobile">
+                <img class="collage-nursery" src="assets/alumia/stage-nursery.webp" alt="Alumia miniature 3D clay-and-felt nursery diorama">
+              </div>
+              <span class="hero-card__badge badge--lilac">02 · Expo · Next.js · Supabase · Private Repo</span>
+            </div>
+            <div class="hero-card__body">
+              <div class="hero-card__top">
+                <h2>Alumia <span class="muted-sub">Pregnancy to Age 2</span></h2>
+                <span class="arrow-chip" aria-hidden="true">↓</span>
+              </div>
+              <p>Continuous maternity &amp; baby milestones platform: climate-personalized layette engine, real-time family timers, WHO growth curves, and a tactile 3D clay-and-felt visual identity.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECT 01: TACTICS ================= -->
+    <section id="tactics" class="project project--tactics">
+      <div class="container">
+        <header class="project__header">
+          <div class="project__eyebrow">
+            <span class="project__num project__num--gold">PROJECT 01</span>
+            <span class="project__tag">Unity 6000.6 (URP Forward+) · C# · Blender · Closed-Source Showcase</span>
+          </div>
+          <h2 class="project__title">Tactics <span class="project__subtitle">— Chronicles of Aldmere</span></h2>
+          <p class="project__desc">
+            A solo-developed PC tactical RPG combining classic 4-directional height-grid strategy, CT turn timelines, and FFT-style job growth with floating isometric dioramas and an automated AI-assisted 3D production pipeline.
+          </p>
+
+          <div class="pill-row">
+            <span class="spec-pill spec-pill--gold">525 EditMode + 24 PlayMode Tests</span>
+            <span class="spec-pill">8 Decoupled Assemblies (Pure C# Logic)</span>
+            <span class="spec-pill">0-Diff Excel → Unity Balance Sync</span>
+            <span class="spec-pill">Gamepad-First · 720p to 4K UI</span>
+            <span class="spec-pill">40–50 Planned Missions</span>
+          </div>
+        </header>
+
+        <!-- Interactive Tabbed Showcase Stage -->
+        <div class="stage-shell" data-tabs="tactics">
+          <div class="stage-bar">
+            <div class="tablist" role="tablist" aria-label="Tactics visual categories">
+              <button class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-diorama" id="tab-diorama" data-tab="diorama">
+                Isometric Dioramas
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-ui" id="tab-ui" data-tab="ui">
+                Live Battle &amp; War Chronicle UI
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-pipeline" id="tab-pipeline" data-tab="pipeline">
+                3D AI &amp; 8-View QA Sheets
+              </button>
+            </div>
+            <span class="stage-hint">Click any image to inspect full resolution</span>
+          </div>
+
+          <!-- TAB 1: DIORAMAS -->
+          <div class="tab-panel is-active" role="tabpanel" id="panel-diorama" aria-labelledby="tab-diorama">
+            <div class="gallery-hero-grid">
+              <figure class="shot shot--featured">
+                <button class="shot__trigger" data-lightbox data-group="tactics-diorama" data-src="assets/tactics/riverside-diorama.webp" data-title="Riverside Village — 14×14 Floating Isometric Diorama (45° Battle Camera)" data-caption="Hand-assembled Blender diorama imported into Unity 6 URP Forward+. Features 11 climbable half-timbered houses, 4 canal bridges, rooftop archer perches, modular props, and custom stylized water.">
+                  <img src="assets/tactics/riverside-diorama.webp" alt="Riverside Village floating isometric diorama with blue canals, timber houses, fountain, bridges and chibi units" loading="eager">
+                  <span class="zoom-badge">Inspect 1080p</span>
+                </button>
+                <figcaption>
+                  <strong>Riverside Village · Battle Camera (45° Ortho)</strong>
+                  <span>14×14 floating diorama built in Blender &amp; Unity URP — climbable roofs, deep-water canals, and grid-aligned tactical sightlines.</span>
+                </figcaption>
+              </figure>
+
+              <div class="gallery-side-stack">
+                <figure class="shot">
+                  <button class="shot__trigger" data-lightbox data-group="tactics-diorama" data-src="assets/tactics/riverside-closeup.webp" data-title="Riverside Village Plaza — Material & Prop Look-Dev Close-Up" data-caption="Close-up view verifying hand-painted roof tiles, cobblestone steps, water fountain, wooden cart, well, and team rings under unit feet.">
+                    <img src="assets/tactics/riverside-closeup.webp" alt="Close-up of Riverside Village stone bridges, fountain, wooden cart, and blue/red squad units" loading="lazy">
+                    <span class="zoom-badge">Zoom</span>
+                  </button>
+                  <figcaption>
+                    <strong>Plaza &amp; Canal Close-Up</strong>
+                    <span>Hand-painted textures, fountain centerpiece, and team-ring readability.</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="shot">
+                  <button class="shot__trigger" data-lightbox data-group="tactics-diorama" data-src="assets/tactics/riverside-tactical60.webp" data-title="Tactical View (60° Overhead Camera)" data-caption="Toggleable 60° Tactical View designed for instant height, chokepoint, and deployment readability on gamepad and keyboard.">
+                    <img src="assets/tactics/riverside-tactical60.webp" alt="Overhead 60-degree Tactical View of the Riverside Village island showing bridges and squad positions" loading="lazy">
+                    <span class="zoom-badge">Zoom</span>
+                  </button>
+                  <figcaption>
+                    <strong>Tactical View (60° Overhead)</strong>
+                    <span>One-button overhead view to read bridges, heights, and flanking lanes.</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: LIVE BATTLE & WAR CHRONICLE UI -->
+          <div class="tab-panel" role="tabpanel" id="panel-ui" aria-labelledby="tab-ui" hidden>
+            <div class="gallery-hero-grid">
+              <figure class="shot shot--featured">
+                <button class="shot__trigger" data-lightbox data-group="tactics-ui" data-src="assets/tactics/battle-hud.webp" data-title="Live Unity Battle View — War Chronicle HUD & Range Grid" data-caption="Captured straight from Unity Game View on the Meadow Ruins test stage: CT turn-order portrait ribbon, parchment command slip, HP/MP/CT bars, height indicator, and Manhattan attack-range tile overlay.">
+                  <img src="assets/tactics/battle-hud.webp" alt="Live Unity battle screenshot showing War Chronicle parchment HUD, CT turn order portraits, and red tactical range tiles" loading="lazy">
+                  <span class="zoom-badge">Inspect 1080p</span>
+                </button>
+                <figcaption>
+                  <strong>Live Battle HUD · Unity UI Toolkit</strong>
+                  <span>CT turn-order ribbon, parchment command slip, Manhattan range overlay, and dynamic height readout.</span>
+                </figcaption>
+              </figure>
+
+              <div class="gallery-side-stack">
+                <figure class="shot">
+                  <button class="shot__trigger" data-lightbox data-group="tactics-ui" data-src="assets/tactics/title-screen.webp" data-title="Title Screen — War Chronicle Visual Identity" data-caption="Leather-bound campaign chronicle aesthetic with wax seal, baked 2× textures from HTML/CSS via headless Chrome, and Continue/Load save-slot state.">
+                    <img src="assets/tactics/title-screen.webp" alt="Tactics Chronicles of Aldmere title screen with gold serif logo on leather background and parchment menu with wax seal" loading="lazy">
+                    <span class="zoom-badge">Zoom</span>
+                  </button>
+                  <figcaption>
+                    <strong>Title Screen · Baked 2× UI Toolkit</strong>
+                    <span>Tooled leather, gold crest, and wax-sealed parchment menu (720p–4K).</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="shot">
+                  <button class="shot__trigger" data-lightbox data-group="tactics-ui" data-src="assets/tactics/unit-sheet.webp" data-title="Unit Record Screen — FFT Raw-Stat & 5-Slot Equipment System" data-caption="Full unit inspection screen displaying job level, JP progression, 5 equipment slots + support ability slot, live stat preview, and keyboard/gamepad glyph prompts.">
+                    <img src="assets/tactics/unit-sheet.webp" alt="Parchment unit record sheet for Ivan showing equipment slots, support ability, job levels, portrait, and full stats" loading="lazy">
+                    <span class="zoom-badge">Zoom</span>
+                  </button>
+                  <figcaption>
+                    <strong>Unit Record &amp; Job Progression</strong>
+                    <span>5-slot equipment, Support slot, FFT raw-stat growth, and live gear diffs.</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="gallery-sub-row">
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-ui" data-src="assets/tactics/party-roster.webp" data-title="Company Muster Roll — 24-Unit Roster Management" data-caption="Deploy up to 6 units from a 24-character roster combining story characters and seeded Tavern recruits.">
+                  <img src="assets/tactics/party-roster.webp" alt="War Chronicle Party roster screen showing six units on diamond stone tiles, war funds gold, and unit summary" loading="lazy">
+                  <span class="zoom-badge">Zoom</span>
+                </button>
+                <figcaption>
+                  <strong>Party Roster (Up to 24 Units)</strong>
+                  <span>Named party + seeded Tavern recruits with instant stat cycling.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-ui" data-src="assets/tactics/cutscene-dialogue.webp" data-title="In-Engine Cutscene System & Speech Bubbles" data-caption="Data-driven CutsceneDefinition steps (Spawn, Move, Face, Say, CameraFocus, Music, Fade) rendered live on the battle diorama with typewriter parchment speech bubbles.">
+                  <img src="assets/tactics/cutscene-dialogue.webp" alt="In-game tactical cutscene on Meadow Ruins with parchment speech bubble and character portrait above speaking unit" loading="lazy">
+                  <span class="zoom-badge">Zoom</span>
+                </button>
+                <figcaption>
+                  <strong>In-Engine Cutscenes</strong>
+                  <span>Inspector-authored step sequences with typewriter dialogue bubbles &amp; skip/fast-forward.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- TAB 3: 3D AI & 8-VIEW QA PIPELINE -->
+          <div class="tab-panel" role="tabpanel" id="panel-pipeline" aria-labelledby="tab-pipeline" hidden>
+            <div class="pipeline-banner">
+              <strong>6-Stage Automated 3D Quality Gate:</strong> Every AI-generated character &amp; prop (concept → turnaround → Tripo3D/Meshy) passes through Blender geometry refinement, triangle budgeting (~10k tris/unit), and automated <strong>8-view validation sheets</strong> (4 ortho views + top + 3/4 + in-game camera at 180 &amp; 90 px/m) before entering Unity.
+            </div>
+
+            <div class="gallery-qa-grid">
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-qa" data-src="assets/tactics/char-soldier-8view.webp" data-title="Soldier Class — Stage 3 R2 8-View Validation Sheet (10,165 Tris)" data-caption="Chibi Soldier character validated across 4 orthographic axes, top view, 3/4 perspective, and isometric game-camera scale sheets at 180 px/m and 90 px/m.">
+                  <img src="assets/tactics/char-soldier-8view.webp" alt="Eight-view Blender QA sheet for Soldier 3D chibi unit with 10,165 triangles and isometric tile scale previews" loading="lazy">
+                  <span class="zoom-badge">Inspect Sheet</span>
+                </button>
+                <figcaption>
+                  <strong>Soldier · 10,165 Tris</strong>
+                  <span>Tier 1 starter class — multi-view ortho + isometric tile scale check.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-qa" data-src="assets/tactics/char-wizard-8view.webp" data-title="Wizard Class — Stage 3 R3 8-View Validation Sheet (10,387 Tris)" data-caption="Tier 2 offensive mage (Fire / Ice / Thunder I–IV) reconstructed from concept art through Meshy/HY3D + Blender refinement.">
+                  <img src="assets/tactics/char-wizard-8view.webp" alt="Eight-view Blender QA sheet for hooded Wizard 3D character with navy gold-trimmed robes" loading="lazy">
+                  <span class="zoom-badge">Inspect Sheet</span>
+                </button>
+                <figcaption>
+                  <strong>Wizard · 10,387 Tris</strong>
+                  <span>Tier 2 elemental caster — shadowed hood silhouette checked at game scale.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-qa" data-src="assets/tactics/char-archer-8view.webp" data-title="Archer Class — Stage 3 R3 8-View Validation Sheet (10,395 Tris)" data-caption="Ranged class with helmet silhouette, chainmail, hip quiver, and height-aware bow range scaling in combat.">
+                  <img src="assets/tactics/char-archer-8view.webp" alt="Eight-view Blender QA sheet for Archer 3D chibi character with chainmail and hip quiver" loading="lazy">
+                  <span class="zoom-badge">Inspect Sheet</span>
+                </button>
+                <figcaption>
+                  <strong>Archer · 10,395 Tris</strong>
+                  <span>Ranged specialist — consistent chibi proportions &amp; silhouette readability.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="shot">
+                <button class="shot__trigger" data-lightbox data-group="tactics-qa" data-src="assets/tactics/props-8view-sheet.webp" data-title="Modular Village Props — 8-Asset Geometry Refinement Sheet" data-caption="Batch geometry refinement & unit-scale verification for Barrel, Crates, Boulders, Well, Market Cart, Tree, Watchtower, and Fountain props.">
+                  <img src="assets/tactics/props-8view-sheet.webp" alt="Stage 3 geometry refinement overview sheet for 8 medieval village 3D props compared next to a chibi soldier" loading="lazy">
+                  <span class="zoom-badge">Inspect Sheet</span>
+                </button>
+                <figcaption>
+                  <strong>Village Props Kit · 8 Assets Verified</strong>
+                  <span>Well, fountain, watchtower, cart, crates, barrels, boulders &amp; trees checked next to unit scale.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Engineering Architecture Cards -->
+        <div class="arch-grid">
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--gold">ARCHITECTURE</span>
+              <h3>Pure C# Tactical Core</h3>
+            </div>
+            <p>
+              Split into <strong>8 Unity Assembly Definitions</strong> where <code>Tactics.Logic</code> has zero <code>UnityEngine</code> dependencies. Runs deterministic Manhattan height pathfinding, CT timelines, a unified Action Core (tile/AoE targeting &amp; status attribution), and archetype-scoring enemy AI — verified by <strong>525 EditMode + 24 PlayMode tests</strong>.
+            </p>
+            <div class="code-strip">
+              <code>Logic → Data → Presentation → UI · Save · Cutscenes → App</code>
+            </div>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--gold">DATA &amp; BALANCE</span>
+              <h3>0-Diff Workbook → Unity Pipeline</h3>
+            </div>
+            <p>
+              An Excel balance workbook serves as the single source of truth for FFT raw-stat growth, hits-to-kill curves, 5-slot equipment, and 14 shop unlock phases. Automated export + Unity CLI import + diff scripts guarantee <strong>0 discrepancies</strong> between spreadsheet math and live ScriptableObjects, backed by a balance simulator.
+            </p>
+            <div class="code-strip">
+              <code>Workbook.xlsx → CSV Export → Unity CLI Import → 0-Diff Check</code>
+            </div>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--gold">UI &amp; AUDIO</span>
+              <h3>Programmatic UI Bake &amp; Licensed Audio</h3>
+            </div>
+            <p>
+              <strong>War Chronicle</strong> menus are authored as HTML/CSS mockups and automatically baked at 2× via headless Chrome into Unity UI Toolkit 9-slice textures (720p–4K). Audio uses a custom crossfading engine powered by commercially licensed generators (<strong>ACE-Step 1.5</strong> music + <strong>Stable Audio 3</strong> SFX).
+            </p>
+            <div class="code-strip">
+              <code>bake.html → Headless Chrome 2× → Unity UI Toolkit USS</code>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECT 02: ALUMIA ================= -->
+    <section id="alumia" class="project project--alumia">
+      <div class="container">
+        <header class="project__header">
+          <div class="project__eyebrow">
+            <span class="project__num project__num--lilac">PROJECT 02</span>
+            <span class="project__tag">Expo (iOS &amp; Android) · Next.js · Supabase · Closed-Source Showcase</span>
+          </div>
+          <h2 class="project__title">Alumia <span class="project__subtitle">— Pregnancy to Age 2 Companion</span></h2>
+          <p class="project__desc">
+            A full-stack mobile &amp; web platform guiding parents through one continuous journey — from a climate-personalized pregnancy layette and zero-login baby shower registry to one-handed 3 AM care timers, WHO growth curves, and developmental milestones up to age 2.
+          </p>
+
+          <div class="pill-row">
+            <span class="spec-pill spec-pill--lilac">123 App/Core Tests + 36 pgTAP RLS Suites</span>
+            <span class="spec-pill">55 PostgreSQL Migrations</span>
+            <span class="spec-pill">INMET Climate Engine (5 Thermal Bands)</span>
+            <span class="spec-pill">Real-Time Family Sync &amp; Offline Queue</span>
+            <span class="spec-pill">LGPD Privacy-First · i18n (PT/EN/ES)</span>
+          </div>
+        </header>
+
+        <!-- Authentic Mobile UI Stage (Built with Alumia's Real DESIGN.md Tokens & Real App Artwork) -->
+        <div class="alumia-stage">
+          <div class="alumia-stage__top">
+            <div>
+              <span class="mono-kicker mono-kicker--lilac">DESIGN SYSTEM &amp; PRODUCT PREVIEW</span>
+              <h3>Authentic App Experience — Built From Live Design Tokens &amp; Assets</h3>
+              <p class="alumia-stage__sub">
+                Warm lilac canvas (<code>#FAF6FC</code>), tactile purple blocks (<code>#8C69A3</code>), borderless flat white cards, WCAG 4.5:1 lint-enforced contrast, layered day/night paper-cut sky headers, and an animated 3D sheep mascot.
+              </p>
+            </div>
+            <div class="token-swatches" aria-label="Alumia approved color tokens">
+              <span class="swatch" title="Canvas #FAF6FC"><i style="background:#FAF6FC"></i>#FAF6FC</span>
+              <span class="swatch" title="Tint #F1E6F5"><i style="background:#F1E6F5"></i>#F1E6F5</span>
+              <span class="swatch" title="Button #8C69A3"><i style="background:#8C69A3"></i>#8C69A3</span>
+              <span class="swatch" title="Strong #7A5891"><i style="background:#7A5891"></i>#7A5891</span>
+              <span class="swatch" title="Accent #FBA600"><i style="background:#FBA600"></i>#FBA600</span>
+            </div>
+          </div>
+
+          <div class="phones-row">
+            <!-- PHONE 1: PHASE 1 PREGNANCY & CLIMATE LAYETTE -->
+            <div class="phone-wrap">
+              <div class="phone-frame" aria-label="Alumia Phase 1 Pregnancy and Climate-Personalized Layette screen mockup">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <div class="al-header al-header--day">
+                    <img src="assets/alumia/header-day.jpg" alt="" class="al-header__bg" aria-hidden="true">
+                    <div class="al-header__veil"></div>
+                    <div class="al-header__content">
+                      <div class="al-status"><span>Phase 1 · Pregnancy</span><span>Week 30</span></div>
+                      <div class="al-title">Baby Sofia ▾</div>
+                      <div class="al-progress-row">
+                        <span class="al-pct">42%</span>
+                        <span class="al-days">70 days to due date</span>
+                      </div>
+                      <div class="al-bar">
+                        <div class="al-bar__fill" style="width:42%"></div>
+                        <span class="al-bar__dot" style="left:42%"></span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="al-body">
+                    <div class="al-climate-card">
+                      <div class="al-climate-card__head">
+                        <strong>Curitiba · 1st-Year Climate</strong>
+                        <span class="al-chip">INMET Normals</span>
+                      </div>
+                      <div class="al-climate-bands">
+                        <span class="band band--cool"><b>NB</b>Cool</span>
+                        <span class="band band--cold"><b>3m</b>Cold</span>
+                        <span class="band band--mild"><b>6m</b>Mild</span>
+                        <span class="band band--warm"><b>9m</b>Warm</span>
+                        <span class="band band--warm"><b>12m</b>Warm</span>
+                      </div>
+                    </div>
+
+                    <div class="al-grid-2">
+                      <div class="al-tile">
+                        <span class="al-icon-plate">🎁</span>
+                        <div><b>Baby Shower</b><small>5 gifts reserved</small></div>
+                      </div>
+                      <div class="al-tile">
+                        <span class="al-icon-plate">👨‍👩‍👧</span>
+                        <div><b>Family Sync</b><small>3 members live</small></div>
+                      </div>
+                    </div>
+
+                    <div class="al-list-card">
+                      <div class="al-list-row">
+                        <span><b>Nursery &amp; Sleep</b><small>132 curated items</small></span>
+                        <span class="al-qty">60%</span>
+                      </div>
+                      <div class="al-list-row">
+                        <span><b>Clothing by Season</b><small>Auto-scaled for climate</small></span>
+                        <span class="al-qty al-qty--active">4/6</span>
+                      </div>
+                      <div class="al-list-row">
+                        <span><b>Hospital Bag</b><small>103 items · mom &amp; baby</small></span>
+                        <span class="al-qty">52%</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="phone-caption">
+                <strong>Phase 1 · Climate-Personalized Layette</strong>
+                <span>Real INMET weather normals auto-tune 132 layette &amp; 103 hospital bag items by birth month, city, and multiples.</span>
+              </div>
+            </div>
+
+            <!-- PHONE 2: PHASE 2 BABY 0-2Y ONE-HANDED LIVE TIMER & WHO GROWTH -->
+            <div class="phone-wrap">
+              <div class="phone-frame" aria-label="Alumia Phase 2 Active Baby 0 to 2 years screen with live shared timer and WHO growth curve">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <div class="al-header al-header--night">
+                    <img src="assets/alumia/header-night.jpg" alt="" class="al-header__bg" aria-hidden="true">
+                    <div class="al-header__veil al-header__veil--night"></div>
+                    <div class="al-header__content">
+                      <div class="al-status"><span>Phase 2 · 0–2 Years</span><span>Night Mode</span></div>
+                      <div class="al-title">Theo · 4 months</div>
+                      <div class="al-night-sub">One-handed care log · Synced across family</div>
+                    </div>
+                  </div>
+
+                  <div class="al-body">
+                    <!-- Interactive Live Timer Card -->
+                    <div class="al-brand-block">
+                      <div class="al-brand-block__top">
+                        <span>Live Nursing Timer · Left</span>
+                        <span class="al-live-pill"><i class="live-dot"></i>Synced</span>
+                      </div>
+                      <div class="al-timer-readout" id="alumia-timer">08:42</div>
+                      <div class="al-timer-actions">
+                        <button type="button" class="al-timer-btn" id="alumia-timer-toggle" aria-pressed="true">Pause</button>
+                        <button type="button" class="al-timer-btn al-timer-btn--soft" id="alumia-side-toggle">Switch Side</button>
+                      </div>
+                    </div>
+
+                    <!-- WHO Growth Curve Card -->
+                    <div class="al-card">
+                      <div class="al-card__row">
+                        <strong>WHO Weight Curve</strong>
+                        <span class="al-metric">6.4 kg <small>(+3.3 kg)</small></span>
+                      </div>
+                      <svg class="who-chart" viewBox="0 0 220 72" aria-label="WHO growth percentile band chart">
+                        <path d="M0 58 C60 44, 130 28, 220 14 L220 0 C130 10, 60 28, 0 42 Z" fill="#F1E6F5"/>
+                        <path d="M0 53 C60 40, 130 24, 220 11 L220 5 C130 16, 60 33, 0 46 Z" fill="#E3D0EC"/>
+                        <path d="M0 50 C55 39, 105 28, 152 19" fill="none" stroke="#7A5891" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="0" cy="50" r="3" fill="#8C69A3"/>
+                        <circle cx="76" cy="34" r="3" fill="#8C69A3"/>
+                        <circle cx="152" cy="19" r="4" fill="#FBA600" stroke="#FFFFFF" stroke-width="1.5"/>
+                      </svg>
+                      <div class="al-card__foot">
+                        <span>Birth 3.1 kg → 4m 6.4 kg</span>
+                        <span>On-device chart scan</span>
+                      </div>
+                    </div>
+
+                    <div class="al-mini-pills">
+                      <span><b>Vaccines</b> 4m up to date</span>
+                      <span><b>Offline</b> Queue ready</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="phone-caption">
+                <strong>Phase 2 · One-Handed 3 AM Care &amp; WHO Growth</strong>
+                <span>Try the live timer above — built for tired nights with real-time family sync, WHO curves, vaccines &amp; offline queue.</span>
+              </div>
+            </div>
+
+            <!-- PHONE 3: ANIMATED 3D MASCOT & LAYERED FELT MOBILE SCENE -->
+            <div class="phone-wrap">
+              <div class="phone-frame" aria-label="Alumia layered 3D sheep mascot and swinging felt mobile scene">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen al-screen--white">
+                  <div class="al-mobile-scene">
+                    <img src="assets/alumia/mascot-mobile-scene.jpg" alt="Alumia 3D white fluffy sheep mascot looking up at a wooden baby mobile" class="al-scene-bg">
+                    <img src="assets/alumia/mobile-moon.png" alt="" class="al-felt al-felt--moon" aria-hidden="true">
+                    <img src="assets/alumia/mobile-onesie.png" alt="" class="al-felt al-felt--onesie" aria-hidden="true">
+                    <img src="assets/alumia/mobile-star.png" alt="" class="al-felt al-felt--star" aria-hidden="true">
+                  </div>
+                  <div class="al-paywall-copy">
+                    <div class="al-paywall-eyebrow">One Subscription · Whole Family</div>
+                    <div class="al-paywall-title">Every milestone, together.</div>
+                    <p>Pregnancy layette, live family timers, WHO growth curves &amp; baby album — one Pro plan unlocks every invited partner &amp; grandparent.</p>
+                    <div class="al-cta-pill">Start 3-day free trial</div>
+                    <span class="al-paywall-note">RevenueCat · iOS &amp; Android · LGPD compliant</span>
+                  </div>
+                </div>
+              </div>
+              <div class="phone-caption">
+                <strong>Animated 3D Mascot &amp; Layered Felt Mobile</strong>
+                <span>Original 3D clay-and-felt sheep (Rive + WebP) with layered swinging mobile pieces crafted for calm, tactile warmth.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Stage Developmental Mascot Strip (100% Real App Art) -->
+        <div class="mascot-strip">
+          <div class="mascot-strip__head">
+            <div>
+              <span class="mono-kicker mono-kicker--lilac">GENERATIVE 3D ART DIRECTION</span>
+              <h3>Continuous Journey Art — Pregnancy Through 24 Months</h3>
+            </div>
+            <span class="stage-hint">Real in-app illustrations · Click to zoom</span>
+          </div>
+
+          <div class="mascot-grid">
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/stage-nursery.webp" data-title="Alumia — Pregnancy & Layette Miniature Nursery" data-caption="3D clay-and-felt miniature nursery diorama shown upon completing the personalized layette onboarding.">
+                <img src="assets/alumia/stage-nursery.webp" alt="3D pastel miniature nursery diorama with wooden crib, knitted blanket, and packed maternity suitcase" loading="lazy">
+              </button>
+              <figcaption><strong>Pregnancy</strong><span>Nursery &amp; layette</span></figcaption>
+            </figure>
+
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/stage-0m.webp" data-title="Alumia — 0 to 3 Months Stage" data-caption="Lilac sheep mascot on pastel play mat reaching toward wooden baby gym charms.">
+                <img src="assets/alumia/stage-0m.webp" alt="3D lilac sheep mascot lying on a play mat reaching for a felt star on a wooden baby gym" loading="lazy">
+              </button>
+              <figcaption><strong>0–3 Months</strong><span>First routines</span></figcaption>
+            </figure>
+
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/stage-4m.webp" data-title="Alumia — 4 to 5 Months Stage" data-caption="Mascot sitting supported with a pastel rattle and cloth storybook.">
+                <img src="assets/alumia/stage-4m.webp" alt="3D lilac sheep mascot sitting on a cushion holding a pastel rattle beside an open book" loading="lazy">
+              </button>
+              <figcaption><strong>4–5 Months</strong><span>Play &amp; leaps</span></figcaption>
+            </figure>
+
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/stage-6m.webp" data-title="Alumia — 6 to 11 Months (First Solids)" data-caption="Mascot in wooden high chair exploring first solid foods, paired with Alumia's Food Introduction tracker.">
+                <img src="assets/alumia/stage-6m.webp" alt="3D lilac sheep mascot in a wooden high chair wearing a bib with a bowl of puree and spoon" loading="lazy">
+              </button>
+              <figcaption><strong>6–11 Months</strong><span>First solids</span></figcaption>
+            </figure>
+
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/stage-12m.webp" data-title="Alumia — 12 to 24 Months (First Steps)" data-caption="Mascot walking with a wooden block push-walker for toddler milestones.">
+                <img src="assets/alumia/stage-12m.webp" alt="3D lilac sheep mascot taking first steps pushing a wooden cart filled with pastel blocks" loading="lazy">
+              </button>
+              <figcaption><strong>12–24 Months</strong><span>First steps</span></figcaption>
+            </figure>
+
+            <figure class="mascot-card">
+              <button class="shot__trigger" data-lightbox data-group="alumia-art" data-src="assets/alumia/food-intro.webp" data-title="Alumia — Paper-Cut Food Introduction Artwork" data-caption="Tactile paper-cut illustration accompanying Alumia's solids introduction guide and food allergy/acceptance log.">
+                <img src="assets/alumia/food-intro.webp" alt="Paper-cut illustration of bananas, pumpkin, broccoli, carrot, apple, and a baby bowl with wooden spoon" loading="lazy">
+              </button>
+              <figcaption><strong>Nutrition</strong><span>Paper-cut system</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Alumia Architecture Cards -->
+        <div class="arch-grid">
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--lilac">MONOREPO</span>
+              <h3>Cross-Platform TypeScript Core</h3>
+            </div>
+            <p>
+              Strict TypeScript <code>pnpm + Turborepo</code> monorepo sharing pure, Deno-compatible business logic (<code>packages/core</code>), catalog data, design tokens, and multi-language <code>i18n</code> across <strong>Expo / NativeWind</strong> (iOS &amp; Android), <strong>Next.js</strong> (public baby shower gift pages without login), and Supabase Edge Functions.
+            </p>
+            <div class="code-strip">
+              <code>apps/{mobile,web} · packages/{core,catalog,i18n,config}</code>
+            </div>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--lilac">DOMAIN ENGINES</span>
+              <h3>Climate, WHO Curves &amp; Twin Math</h3>
+            </div>
+            <p>
+              Deterministic layette sizing computes exact quantities across <strong>5 INMET climate bands</strong> based on city &amp; due date — scaling baby items for twins while keeping single-unit household items un-doubled. Phase 2 tracks per-twin <strong>WHO percentiles</strong>, vaccine schedules, and clothing size alerts.
+            </p>
+            <div class="code-strip">
+              <code>INMET Normals + WHO Percentiles + Ministry of Health</code>
+            </div>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-card__head">
+              <span class="mono-kicker mono-kicker--lilac">SECURITY &amp; PRIVACY</span>
+              <h3>LGPD-First RLS &amp; On-Device Scan</h3>
+            </div>
+            <p>
+              Built for children's data privacy: <strong>55 SQL migrations</strong> and <strong>36 pgTAP RLS test suites</strong> enforce strict family-scoped access, explicit health-data consent, instant account &amp; photo wipe, offline queuing, and a <strong>zero-cloud-AI</strong> on-device child health booklet scanner.
+            </p>
+            <div class="code-strip">
+              <code>Supabase RLS · 36 pgTAP · Claude Edge Fns · RevenueCat</code>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AI WORKFLOWS & ENGINEERING ================= -->
+    <section id="pipelines" class="pipelines">
+      <div class="container">
+        <header class="project__header">
+          <div class="project__eyebrow">
+            <span class="project__num">HOW I BUILD</span>
+            <span class="project__tag">Solo Execution at Team Velocity</span>
+          </div>
+          <h2 class="project__title">Agentic Engineering &amp; Multimodal AI Pipelines</h2>
+          <p class="project__desc">
+            Both projects are designed from day one to leverage coding agents, tool-driven editors, and generative media — backed by automated verification gates so AI speed never compromises engineering quality.
+          </p>
+        </header>
+
+        <div class="workflow-grid">
+          <article class="workflow-card">
+            <span class="workflow-num">01</span>
+            <h3>Multi-Agent Tooling Loops</h3>
+            <p>
+              Orchestrating coding agents directly against <strong>Unity CLI</strong> (automated EditMode/PlayMode test runs, scene captures, balance imports), <strong>Blender MCP</strong> (mesh inspection &amp; 8-view renders), and strict <strong>TypeScript / pgTAP</strong> CI pipelines — including blind art critique and adversarial code review passes.
+            </p>
+          </article>
+
+          <article class="workflow-card">
+            <span class="workflow-num">02</span>
+            <h3>Iterative 3D &amp; Tactile Art</h3>
+            <p>
+              End-to-end visual production: concept art → multi-view turnarounds → <strong>Tripo3D / Meshy</strong> → 6-stage Blender geometry cleanup and game-camera readability sheets for <em>Tactics</em>; layered 3D clay-and-felt scenes, paper-cut skies, and <strong>Rive</strong> mascot animation for <em>Alumia</em>.
+            </p>
+          </article>
+
+          <article class="workflow-card">
+            <span class="workflow-num">03</span>
+            <h3>Programmatic UI &amp; Audio</h3>
+            <p>
+              Eliminating manual bottlenecks with code: headless-Chrome 2× texture baking from HTML/CSS into Unity UI Toolkit (<em>War Chronicle</em>), automated WCAG 4.5:1 design token linting (<em>Alumia</em>), and commercially licensed AI audio synthesis (<strong>ACE-Step 1.5</strong> &amp; <strong>Stable Audio 3</strong>).
+            </p>
+          </article>
+
+          <article class="workflow-card">
+            <span class="workflow-num">04</span>
+            <h3>Deterministic Verification</h3>
+            <p>
+              AI writes fast; deterministic tests keep it true. Core game rules (<code>Tactics.Logic</code>) and layette/health calculations (<code>packages/core</code>) stay pure, framework-free, and covered by <strong>700+ automated checks</strong> across Unity NUnit, Jest/Vitest, and PostgreSQL pgTAP.
+            </p>
+          </article>
+        </div>
+
+        <!-- Builder Summary Strip -->
+        <div class="builder-box">
+          <div class="builder-box__text">
+            <span class="mono-kicker">ABOUT THE BUILDER</span>
+            <h3>Anderson — Solo Indie Developer in Brazil</h3>
+            <p>
+              Pushing how far one developer can go combining coding agents, multimodal generation, and production engineering rigor. Both <strong>Tactics</strong> and <strong>Alumia</strong> are private commercial projects in active development — happy to walk through architecture, demos, or test suites on request.
+            </p>
+          </div>
+          <div class="builder-box__links">
+            <a class="btn btn--gold" href="https://github.com/AndersonNDZ" target="_blank" rel="noopener noreferrer">github.com/AndersonNDZ</a>
+            <a class="btn btn--ghost" href="https://x.com/AndersonNdz" target="_blank" rel="noopener noreferrer">x.com/AndersonNdz</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Anderson (@AndersonNDZ) · Built solo from Brazil.</span>
+      <span class="footer__note">All renders, captures, UI artwork &amp; engineering telemetry come directly from active local builds.</span>
+    </div>
+  </footer>
+
+  <!-- ================= FULL-RESOLUTION LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__bar">
+        <div class="lightbox__meta">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-caption"></p>
+        </div>
+        <div class="lightbox__controls">
+          <span class="lightbox__counter" id="lightbox-counter"></span>
+          <button type="button" class="lb-btn" id="lightbox-prev" aria-label="Previous image">←</button>
+          <button type="button" class="lb-btn" id="lightbox-next" aria-label="Next image">→</button>
+          <button type="button" class="lb-btn lb-btn--close" data-lightbox-close aria-label="Close preview">✕</button>
+        </div>
+      </div>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

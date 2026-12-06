@@ -698,6 +698,23 @@ code {
   color: #f3ce84;
 }
 
+.inline-oss-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  font: 600 12px/1.4 var(--font-mono);
+  white-space: nowrap;
+}
+
+.inline-oss-link:hover {
+  background: rgba(226, 177, 84, 0.24);
+}
+
 .shot {
   margin: 0;
   background: var(--bg-card);
